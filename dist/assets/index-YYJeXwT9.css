@@ -1,0 +1,1 @@
+*{box-sizing:border-box}body{margin:0}button{cursor:pointer}input,button,select,textarea{font:inherit}@keyframes fadeIn{0%{opacity:0;transform:translateY(20px) scale(.95)}to{opacity:1;transform:translateY(0) scale(1)}}
